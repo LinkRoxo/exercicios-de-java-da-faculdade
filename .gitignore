@@ -4,7 +4,7 @@ target/
 # Ant / NetBeans build output
 build/
 dist/
-nbproject/private/
+nbproject/
 
 # Java artifacts
 *.class
